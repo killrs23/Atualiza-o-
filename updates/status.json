@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "canal": "stable",
+  "jogo": "Cronicas de Vespera",
+  "status": "preparacao",
+  "atualizacaoDisponivel": false,
+  "versao": null,
+  "pacote": null,
+  "mensagem": "Canal oficial configurado. Nenhuma atualização pública disponível."
+}
